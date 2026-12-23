@@ -41,6 +41,8 @@ How each line is marked:
 
 *Later on 23 December 2026, in his words. Typos are corrected:* "The failure of the hippocampus was the one I was wondering about. The Ghost might actually die at that point and wait for a brood to replace when there is an all clear. I wonder if other things make it die. What about anesthesia? I wonder if that kills it straight up, with a brood replacing it after the all clear. My question would be how the brood survives? Is it protected with something? The alternative to the ghost dying is that it's incapacitated or needed to temporarily or permanently bail."
 
+*Later again on 23 December 2026, in his words:* "Does anaesthesia do that to bacteria? I mean, it's like an ultra dose of ATP, right? Or what would knock it out? Some signal that it has to sleep or do something else?"
+
 ## Killed, stunned, or gone
 
 Leonhard sets out three things a drug might do to the engineer. Each predicts something different about recovery.
@@ -48,7 +50,7 @@ Leonhard sets out three things a drug might do to the engineer. Each predicts so
 | What happens to the engineer | What it predicts | What bears on it |
 | --- | --- | --- |
 | **Killed, and replaced from the brood** | Recovery takes as long as a replacement takes to wake and grow: hours to days. | Bacteria keep dormant reserves that survive an attack and wake afterwards. See [the brood](#how-a-brood-would-survive). |
-| **Stunned** | Recovery in minutes, as soon as the drug clears. | Anaesthetics still single-celled creatures and release them again. See [anaesthetics](#anaesthetics). |
+| **Stunned** | Recovery in minutes, as soon as the drug clears. | Anaesthetics still single-celled creatures and release them again, and the protein they bind has bacterial relatives. See [anaesthetics](#anaesthetics) and [what would knock a bacterium out](#what-would-knock-a-bacterium-out). |
 | **Gone, for a time or for good** | Recovery only if it returns, or if another arrives. | The best-studied inherited bacterium survives outside a cell for days. See [bailing](#bailing). |
 
 - **Claude:** people wake from an anaesthetic within minutes. No bacterium divides that fast. For anaesthesia, and for an ordinary blackout, that favours "stunned" over "killed and replaced".
@@ -73,6 +75,33 @@ Leonhard sets out three things a drug might do to the engineer. Each predicts so
 - **Claude:** an anaesthetic may be the one kind of drug that quiets the engineer and the hull together, since it works on both kinds of cell.
 - **Published:** in adult rats, four hours of the anaesthetic isoflurane lowered the birth of new cells in the hippocampus for one day and then raised it five to ten days later. Those rats did better on a memory test in the long term. In week-old rats the fall lasted at least five days and a lasting memory deficit followed ([Stratmann et al. 2009](https://doi.org/10.1097/ALN.0b013e31819c463d)).
 - **Claude:** that fall and rebound is the hull's own brood of new neurons, not bacteria. It has the shape Leonhard describes: a loss, then a replacement after the all clear.
+
+## What would knock a bacterium out
+
+Leonhard asks whether anaesthetics act on bacteria at all, whether the effect is like a large dose of ATP, and whether the knock-out is a signal to sleep. ATP is the molecule cells use to carry energy.
+
+**The lock the drugs fit is found in bacteria.**
+
+- **Published:** the main targets of general anaesthetics are thought to be a family of channel proteins in nerve cells, among them the receptor for the calming signal GABA. A bacterial member of the same family, called GLIC, is sensitive to general anaesthetics at the concentrations used on patients. Its structure has been solved with the anaesthetics propofol and desflurane sitting in it ([Nury et al. 2011](https://doi.org/10.1038/nature09647)).
+- **Published:** five anaesthetics, desflurane, halothane, isoflurane, sevoflurane and propofol, changed the current through that bacterial channel at or below clinical concentrations. Ethanol and nitrous oxide did not ([Weng et al. 2010](https://doi.org/10.1213/ANE.0b013e3181c4bc69)).
+- **Published:** a second bacterial channel of the family, ELIC, is opened by GABA itself and is affected by benzodiazepines, the class of sedatives that includes diazepam, much as the animal receptor is ([Spurny et al. 2012](https://doi.org/10.1073/pnas.1208208109)).
+- **Published:** among organisms with a cell nucleus, this receptor family is found only in animals. Relatives exist in several bacteria. The authors suggest the animal receptors may have come from a prokaryote by gene transfer, before the living animal groups diverged ([Tasneem et al. 2005](https://doi.org/10.1186/gb-2004-6-1-r4)).
+- **Claude:** these are bacterial proteins, measured mostly after being moved into frog eggs or crystallised. They show that the binding site exists in bacteria. They do not show a living bacterium being put under.
+- **Claude:** on Leonhard's picture the animal's "sleep now" receptor would be the crew's own part, fitted into the hull, and an anaesthetic would be a key that fits both.
+
+**It is the opposite of a dose of ATP.**
+
+- **Published:** the gas anaesthetics halothane, isoflurane and sevoflurane block complex I, the first step of the machinery that makes ATP, in heart mitochondria ([Hanley et al. 2002](https://doi.org/10.1113/jphysiol.2002.025015)). Isoflurane does the same in the mitochondria of a nematode worm, though the worm's stillness was not explained by that alone ([Kayser et al. 2011](https://doi.org/10.1213/ANE.0b013e3182121d37)).
+- **Unsourced:** mitochondria descend from bacteria, and many bacteria carry the same complex.
+- **Claude:** so an anaesthetic would cut the engineer's power supply. It would not flood it.
+
+**Low ATP is what sends a bacterium dormant.**
+
+- **Published:** in *Staphylococcus aureus*, dormant persister cells form when a cell's ATP drops, and the ATP level predicts whether an antibiotic will kill the cell ([Conlon et al. 2016](https://doi.org/10.1038/nmicrobiol.2016.51)).
+- **Published:** in *Escherichia coli*, lowering ATP by itself made cells tolerant of antibiotics. The authors conclude that chance variation in ATP is the main way persisters form ([Shan et al. 2017](https://doi.org/10.1128/mBio.02267-16)).
+- **Claude:** put together, this gives a route by which an anaesthetic could send a bacterium to sleep: it lowers the cell's ATP, and low ATP is the bacterial signal for dormancy. No experiment known to Claude has shown an anaesthetic making persisters.
+- **Unsourced:** in animals, adenosine, which is what is left of ATP after it is spent, builds up during waking and brings on sleep. Caffeine works by blocking it.
+- **Claude:** Leonhard's link between ATP and the knock-out fits that with the sign reversed. The signal for sleep is spent ATP, not extra ATP.
 
 ## Antibiotics
 
@@ -122,6 +151,7 @@ Leonhard asks how the brood survives what kills the queen, and whether something
 - **Antibiotics that reach the brain against those that do not.** If an engineer sat in the brain, the first group should disturb mood and judgment more often. Side-effect records would allow the comparison.
 - **Antipsychotics and the bacteria they stop.** The drugs that work best should share a bacterial target. The published tables of the drug screen would allow a first look.
 - **Time to recover.** "Stunned" predicts recovery in minutes, and "killed and replaced" predicts hours to days. Recovery times after anaesthesia, blackout and concussion are on record.
+- **Anaesthetics and dormant bacteria.** If an anaesthetic lowers a bacterium's ATP, a culture exposed to one should hold more persister cells afterwards. That is a bench experiment on ordinary laboratory bacteria, and it has a yes or no answer.
 - **The hippocampus itself.** A bacterium is about a thousandth of a millimetre across and would be visible in electron-microscope maps of brain tissue. Public maps of mouse hippocampus exist.
 
 ## References
@@ -130,6 +160,9 @@ Leonhard asks how the brood survives what kills the queen, and whether something
 - Albertson R, Tan V, Leads RR, Reyes M, Sullivan W, Casper-Lindley C (2013). Mapping *Wolbachia* distributions in the adult *Drosophila* brain. *Cell Microbiol* 15:1527–1544. [doi](https://doi.org/10.1111/cmi.12136)
 - Balaban NQ, Merrin J, Chait R, Kowalik L, Leibler S (2004). Bacterial persistence as a phenotypic switch. *Science* 305:1622–1625. [doi](https://doi.org/10.1126/science.1099390)
 - Björkhem I, Meaney S (2004). Brain cholesterol: long secret life behind a barrier. *Arterioscler Thromb Vasc Biol* 24:806–815. [doi](https://doi.org/10.1161/01.ATV.0000120374.59826.1b)
+- Conlon BP, Rowe SE, Gandt AB, Nuxoll AS, Donegan NP, Zalis EA et al. (2016). Persister formation in *Staphylococcus aureus* is associated with ATP depletion. *Nat Microbiol* 1:16051. [doi](https://doi.org/10.1038/nmicrobiol.2016.51)
+- Hanley PJ, Ray J, Brandt U, Daut J (2002). Halothane, isoflurane and sevoflurane inhibit NADH:ubiquinone oxidoreductase (complex I) of cardiac mitochondria. *J Physiol* 544:687–693. [doi](https://doi.org/10.1113/jphysiol.2002.025015)
+- Kayser EB, Suthammarak W, Morgan PG, Sedensky MM (2011). Isoflurane selectively inhibits distal mitochondrial complex I in *Caenorhabditis elegans*. *Anesth Analg* 112:1321–1329. [doi](https://doi.org/10.1213/ANE.0b013e3182121d37)
 - Kelz MB, Mashour GA (2019). The biology of general anesthesia from paramecium to primate. *Curr Biol* 29:R1199–R1210. [doi](https://doi.org/10.1016/j.cub.2019.09.071)
 - Lewis K (2010). Persister cells. *Annu Rev Microbiol* 64:357–372. [doi](https://doi.org/10.1146/annurev.micro.112408.134306)
 - Madsen TM, Treschow A, Bengzon J, Bolwig TG, Lindvall O, Tingström A (2000). Increased neurogenesis in a model of electroconvulsive therapy. *Biol Psychiatry* 47:1043–1049. [doi](https://doi.org/10.1016/s0006-3223(00)00228-6)
@@ -137,9 +170,14 @@ Leonhard asks how the brood survives what kills the queen, and whether something
 - Milan NF, Kacsoh BZ, Schlenke TA (2012). Alcohol consumption as self-medication against blood-borne parasites in the fruit fly. *Curr Biol* 22:488–493. [doi](https://doi.org/10.1016/j.cub.2012.01.045)
 - Möhle L et al. (2016). Ly6C(hi) monocytes provide a link between antibiotic-induced changes in gut microbiota and adult hippocampal neurogenesis. *Cell Rep* 15:1945–1956. [doi](https://doi.org/10.1016/j.celrep.2016.04.074)
 - Nixon K, Crews FT (2002). Binge ethanol exposure decreases neurogenesis in adult rat hippocampus. *J Neurochem* 83:1087–1093. [doi](https://doi.org/10.1046/j.1471-4159.2002.01214.x)
+- Nury H, Van Renterghem C, Weng Y, Tran A, Baaden M, Dufresne V et al. (2011). X-ray structures of general anaesthetics bound to a pentameric ligand-gated ion channel. *Nature* 469:428–431. [doi](https://doi.org/10.1038/nature09647)
 - Rasgon JL, Gamston CE, Ren X (2006). Survival of *Wolbachia pipientis* in cell-free medium. *Appl Environ Microbiol* 72:6934–6937. [doi](https://doi.org/10.1128/AEM.01673-06)
 - Ross PA, Wiwatanaratanabutr I, Axford JK, White VL, Endersby-Harshman NM, Hoffmann AA (2017). *Wolbachia* infections in *Aedes aegypti* differ markedly in their response to cyclical heat stress. *PLoS Pathog* 13:e1006006. [doi](https://doi.org/10.1371/journal.ppat.1006006)
+- Shan Y, Brown Gandt A, Rowe SE, Deisinger JP, Conlon BP, Lewis K (2017). ATP-dependent persister formation in *Escherichia coli*. *mBio* 8:e02267-16. [doi](https://doi.org/10.1128/mBio.02267-16)
+- Spurny R, Ramerstorfer J, Price K, Brams M, Ernst M, Nury H et al. (2012). Pentameric ligand-gated ion channel ELIC is activated by GABA and modulated by benzodiazepines. *Proc Natl Acad Sci USA* 109:E3028–E3034. [doi](https://doi.org/10.1073/pnas.1208208109)
 - Stratmann G, Sall JW, May LD, Bell JS, Magnusson KR, Rau V et al. (2009). Isoflurane differentially affects neurogenesis and long-term neurocognitive function in 60-day-old and 7-day-old rats. *Anesthesiology* 110:834–848. [doi](https://doi.org/10.1097/ALN.0b013e31819c463d)
+- Tasneem A, Iyer LM, Jakobsson E, Aravind L (2005). Identification of the prokaryotic ligand-gated ion channels and their implications for the mechanisms and origins of animal Cys-loop ion channels. *Genome Biol* 6:R4. [doi](https://doi.org/10.1186/gb-2004-6-1-r4)
+- Weng Y, Yang L, Corringer PJ, Sonner JM (2010). Anesthetic sensitivity of the *Gloeobacter violaceus* proton-gated ion channel. *Anesth Analg* 110:59–63. [doi](https://doi.org/10.1213/ANE.0b013e3181c4bc69)
 - White AM (2003). What happened? Alcohol, memory blackouts, and the brain. *Alcohol Res Health* 27:186–196. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15303630/)
 
 ## How this was made
