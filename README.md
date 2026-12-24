@@ -10,6 +10,8 @@ Robert Donald Leonhard, J.D., LL.M.
 
 > **This rests on a conjecture that has not been tested.** Leonhard's conjecture is neither proven nor disproven. This page assumes it, adds a further assumption that the conjecture itself does not make, and asks what would follow. It offers no evidence that the conjecture is true.
 
+> **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
+
 > **This is not medical advice.** Nothing here is a reason to take, stop, avoid or change any medicine, drink or drug. The findings quoted come from flies, rats, mice and laboratory dishes unless a line says otherwise.
 
 > **Who wrote what.** The author's statements are quoted in his own words and dated. The published findings were gathered by Claude, Anthropic's AI model, at the author's direction, and are offered in support. Each speculation is marked as Leonhard's or as Claude's. Claude does not endorse this model. Its objections to the conjecture are printed beside each claim in [the parent paper](https://github.com/rdleonhard/ghostwriter-conjecture).
