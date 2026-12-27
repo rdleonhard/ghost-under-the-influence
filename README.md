@@ -156,6 +156,10 @@ Leonhard asks how the brood survives what kills the queen, and whether something
 - **Anaesthetics and dormant bacteria.** If an anaesthetic lowers a bacterium's ATP, a culture exposed to one should hold more persister cells afterwards. That is a bench experiment on ordinary laboratory bacteria, and it has a yes or no answer.
 - **The hippocampus itself.** A bacterium is about a thousandth of a millimetre across and would be visible in electron-microscope maps of brain tissue. Public maps of mouse hippocampus exist.
 
+## A second page: signals
+
+How the Ghost would signal to its own body and to other bodies, through serotonin, melatonin, tears and the brow, with a note on addiction, is on its own page: [Signals](signals.md).
+
 ## References
 
 - Abouesh A, Stone C, Hobbs WR (2002). Antimicrobial-induced mania (antibiomania): a review of spontaneous reports. *J Clin Psychopharmacol* 22:71–81. [doi](https://doi.org/10.1097/00004714-200202000-00012)
